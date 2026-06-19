@@ -1,0 +1,51 @@
+{
+"name": "response-kit",
+"version": "1.0.0",
+"description": "Standardized API response utility for Node.js and Express.js",
+"main": "./src/index.js",
+"types": "./index.d.ts",
+"exports": {
+".": {
+"require": "./src/index.js",
+"import": "./src/index.js",
+"types": "./index.d.ts"
+}
+},
+"files": [
+"src",
+"docs",
+"index.d.ts",
+"README.md",
+"LICENSE"
+],
+"scripts": {
+"lint": "eslint .",
+"format": "prettier --write ."
+},
+"keywords": [
+"express",
+"nodejs",
+"api",
+"response",
+"response-helper",
+"api-response",
+"backend"
+],
+"author": "Piyush Yadav",
+"license": "MIT",
+"type": "commonjs",
+"repository": {
+"type": "git",
+"url": "git+https://github.com/piyush72yaduvanshi/api-response-kit.git"
+},
+"bugs": {
+"url": "https://github.com/piyush72yaduvanshi/api-response-kit/issues"
+},
+"homepage": "https://github.com/piyush72yaduvanshi/api-response-kit#readme",
+"devDependencies": {
+"eslint": "^10.5.0",
+"jest": "^30.4.2",
+"prettier": "^3.8.4",
+"typescript": "^6.0.3"
+}
+}

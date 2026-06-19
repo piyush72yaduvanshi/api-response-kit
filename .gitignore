@@ -1,0 +1,44 @@
+node_modules/
+/.pnp/
+.pnp.js
+
+# Build outputs
+/dist/
+/build/
+/lib/
+/out/
+
+# TypeScript
+*.tsbuildinfo
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Runtime data
+.env
+.env.*
+.cache/
+
+# Testing
+/coverage/
+.nyc_output/
+
+# Editors
+.vscode/
+.idea/
+.DS_Store
+
+# Package artifacts
+*.tgz
+
+# Misc
+.eslintcache
+.prettiercache
+.parcel-cache/
+/.serverless/
+.vercel/
+.turbo/
