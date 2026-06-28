@@ -1,7 +1,7 @@
 {
 "name": "response-kit",
-"version": "1.0.0",
-"description": "Standardized API response utility for Node.js and Express.js",
+"version": "2.0.0",
+"description": "Production-grade API response utility for Node.js and Express.js with middleware support, global configuration, and async handlers",
 "main": "./src/index.js",
 "types": "./index.d.ts",
 "exports": {
@@ -20,7 +20,8 @@
 ],
 "scripts": {
 "lint": "eslint .",
-"format": "prettier --write ."
+"format": "prettier --write .",
+"test:ts": "tsc -p tsconfig.json"
 },
 "keywords": [
 "express",
@@ -29,7 +30,12 @@
 "response",
 "response-helper",
 "api-response",
-"backend"
+"backend",
+"middleware",
+"async-handler",
+"express-middleware",
+"response-kit",
+"error-handler"
 ],
 "author": "Piyush Yadav",
 "license": "MIT",
@@ -42,10 +48,20 @@
 "url": "https://github.com/piyush72yaduvanshi/api-response-kit/issues"
 },
 "homepage": "https://github.com/piyush72yaduvanshi/api-response-kit#readme",
+"peerDependencies": {
+"express": ">=4.0.0"
+},
+"peerDependenciesMeta": {
+"express": {
+"optional": true
+}
+},
 "devDependencies": {
-"eslint": "^10.5.0",
-"jest": "^30.4.2",
-"prettier": "^3.8.4",
-"typescript": "^6.0.3"
+    "@types/express": "^4.17.25",
+    "@types/node": "^20.14.5",
+    "express": "^4.21.2",
+    "jest": "^30.4.2",
+    "prettier": "^3.8.4",
+    "typescript": "^6.0.3"
 }
 }
